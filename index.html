@@ -1,9 +1,107 @@
-<!doctype html>
-<html>
-  <head>
-    <title>This is the title of the webpage!</title>
-  </head>
-  <body>
-    <p>This is an example paragraph. Anything in the <strong>body</strong> tag will appear on the page, just like this <strong>p</strong> tag and its contents.</p>
-  </body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shazmeen Shaikh</title>
+<meta name="description" content="Business and technology consultant. I help people make sense of complex problems, and I write about psychology, money and living well.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shazmeen Shaikh">
+<meta property="og:description" content="Business and technology consultant. I help people make sense of complex problems, and I write about psychology, money and living well.">
+<meta property="og:url" content="https://shazmeenshaikh.github.io/">
+<meta property="og:image" content="https://shazmeenshaikh.github.io/assets/img/shazmeen.jpg">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/quiz.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<header class="bar" id="bar"><div><b><a href="#home" aria-label="Shazmeen Shaikh, home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 11 12 4l8.500 7"/><path d="M6 9.500V20h12V9.500"/><path d="M10 20v-5.500h4V20"/></svg>Shazmeen Shaikh</a></b><nav aria-label="Main"><a href="#about">About</a><a href="#experience">Experience</a><a href="#learn">Learn</a><a href="#tools">Tools</a><a href="#blog">Blog</a><a href="#poems">Poems</a><a href="#book">Book</a></nav><a class="btn" href="#connect">Connect with me</a></div></header>
+
+<main>
+<div class="view" id="v-home">
+<section class="hero"><div class="in hg" id="hg">
+<h1 id="hname"><small>Hi, I'm</small><span class="nm">Shazmeen</span></h1><span class="nm wh" aria-hidden="true">Shazmeen</span>
+<figure class="shot" id="shot"><img src="assets/img/shazmeen.jpg" alt="Shazmeen, smiling, in a navy blazer beside a bright window"></figure>
+<div class="t"><p class="lede">I'm a business and technology consultant. I help people make sense of complex problems, and I write about psychology, money and living well.</p><div class="thru"><p>Connect through</p><div class="dock" data-dock></div></div></div>
+</div></section>
+
+<div class="in"><div class="cred glass rv"><div><b>Consultant</b><span>Strategy, analytics, data and delivery</span></div><div><b>Client-facing</b><span>A main point of contact for executives</span></div><div><b>End to end</b><span>From the first question to the day the answer is in use</span></div><a class="btn" href="#experience">See my experience</a></div></div>
+
+<section style="padding-top:clamp(56px,7vw,100px)"><div class="in">
+<p class="fill" id="fill">By day, I'm a consultant. What I do best is create structure and build client relationships, because I understand both people and systems. Outside of work, I'm fascinated by psychology and why we do what we do. My goal is to understand people well enough to find the simplest path through any problem, and to leave the world a little kinder than I found it.</p>
+<p class="lede rv" style="margin-top:34px">Here's how I've started.</p>
+</div></section>
+
+<section id="work"><div class="in"><div class="head rv"><h2>Work</h2><p class="lede" style="max-width:25em">How I work, and what I write about it.</p></div>
+<div class="do rv"><div class="pick" id="pick" role="tablist" aria-label="How I work" aria-orientation="vertical"><div class="slab glass" aria-hidden="true"></div></div><div class="show glass" id="show" role="tabpanel"><figure id="showpic"></figure><div class="tx" id="showtx"></div></div></div>
+<div class="head rv" style="margin-top:clamp(56px,7vw,92px)"><h3 style="font-size:clamp(28px,3vw,40px)">From the work blog</h3><div class="row" style="gap:8px 26px"><a class="go" href="#blog" data-cat="Consulting">Consulting</a><a class="go" href="#blog" data-cat="Data">Data</a></div></div><div id="feat" class="rv"></div><div class="plist rv" id="hlist"></div>
+</div></section>
+
+<section><div class="in"><div class="head rv"><h2>Shazmeen's side quests</h2><p class="lede" style="max-width:25em">What I do after hours. Tap one to open it.</p></div>
+<div class="tabs" id="tabs"></div><div class="fold" id="fold"><div id="foldin"></div></div></div></section>
+
+<section><div class="in"><div class="head rv"><h2>Four guides to go deeper</h2><p class="lede" style="max-width:25em">Short PDFs on the things they don't teach you in school. Open one to see what's inside.</p></div><div class="covs" data-covs></div></div></section>
+
+<section style="padding-top:0"><div class="in duo"><div class="book" data-book></div><div class="stack rv"><h2>My first book arrives July 2027</h2><p class="lede">Built Without a Blueprint: shaping a life of your own from the circumstances you're given.</p><a class="btn" href="#book">Look inside the idea</a></div></div></section>
+
+<section id="more" style="padding-top:0"><form class="in" id="moreform"><div class="box glass rv"><h2>Want to learn more about any of these?</h2><p class="lede" style="margin-top:14px">Pick as many as you like.</p><div class="chips" id="picks" role="group" aria-label="What you'd like to learn more about"></div><div class="fold" id="morefold"><div><div class="ask"><label for="memail">Where should I write to you?</label><div class="say"><input class="fld" type="email" id="memail" required autocomplete="email" placeholder="you@example.com"><button class="btn">Tell me more</button></div><p class="tiny" style="margin-top:14px">This opens an email to shazmeenjs@gmail.com with your picks filled in. Press send and I'll write back.</p><p class="msg" id="mmsg" role="status"></p></div></div></div></div></form></section>
+</div>
+
+<div class="view" id="v-about">
+<section class="page"><div class="in duo"><div class="stack"><h1 style="font-size:clamp(40px,5vw,66px)">I want to know what makes people who they are</h1><p class="lede">I'm a business and technology consultant. I've worked with teams in technology, travel and life sciences, and my favourite part is the same everywhere: sitting with someone, hearing what's really going on, then making it simpler, with research and creativity behind it.</p><p>I'm very good at my job for a simple reason: I care about the people as much as the problem. I find the real question, build a structure around it, and stay until it works. I'm as comfortable with executives as I am with engineers, and I help them understand each other.</p><p>Outside of work I read about psychology, track my life in numbers, write my book and the odd impromptu poem, and plan the next state to visit. I'm neurodivergent, which means I notice a lot at once. I see patterns early, I connect things that look unrelated, and it's why I love a good plan.</p><p>I've lived in three very different countries, and each one has broken my stereotypes and changed how I see people. Every place has its own rules, and each one feels normal from the inside. It taught me to take less personally, and to build an anchor of my own. It's also why I'm writing a book. When I couldn't find the answers, I started writing them down.</p><div class="dock" data-dock></div></div><div class="port par rv"><img src="assets/img/shazmeen.jpg" alt="Portrait of Shazmeen" style="object-position:46% 0"></div></div></section>
+<section style="padding-top:0"><div class="in"><h2 class="rv">What I believe</h2><ul class="bel rv"><li class="glass"><b>Understand first, answer second</b>Most problems get smaller once somebody feels heard.</li><li class="glass"><b>Two slides beat ten</b>If I can't say it simply, I haven't finished thinking.</li><li class="glass"><b>Use the good china</b>Today is a good enough occasion.</li><li class="glass"><b>Fail, resume, never quit</b>We're all a work in progress.</li></ul></div></section>
+<section style="padding-top:0"><div class="in"><h2 class="rv">Off the clock</h2><div class="life"><div><h3>Always planning the next state</h3><p><a class="go" href="#travel">See where I've been</a></p></div><div><h3>On my shelf</h3><p>The Wedding People, The Subtle Art of Not Giving a F*ck, Supercommunicators</p></div><div><h3>Doing now</h3><p>Writing the first draft of Built Without a Blueprint</p></div></div></div></section>
+</div>
+
+<div class="view" id="v-travel"><section class="page"><div class="in"><div class="head"><div><h1>Travel</h1><p class="lede" style="margin-top:20px">I've lived in three countries and visited 41 of 50 states. Each one changed my mind about something.</p></div><div class="row"><button class="rnd" type="button" id="prev" aria-label="Previous photos">←</button><button class="rnd" type="button" id="next" aria-label="More photos">→</button></div></div></div><div class="strip" id="strip" tabindex="0" aria-label="Travel photos"></div>
+<div class="in"><div class="life"><div><h3>41 states down, 9 to go</h3><div class="meterb"><i></i></div><p>The goal is all 50.</p></div><div><h3>What three countries taught me</h3><p>On not taking things personally</p><p><a class="go" href="#read-own-rules">Read the post</a></p></div></div></div></section></div>
+
+<div class="view" id="v-experience">
+<section class="page"><div class="in"><h1 style="max-width:12em">I bring order to complex problems</h1><p class="lede" style="margin-top:22px">I'm a business and technology consultant working where strategy, data and people meet. I stay with a problem from the first question to the day the answer is in use.</p><div class="row" style="margin-top:28px"><a class="btn" href="#connect">Connect with me</a><a class="btn o" href="mailto:shazmeenjs@gmail.com?subject=Your%20resume">Ask for my resume</a></div>
+<h2 class="rv" style="margin-top:clamp(56px,7vw,96px)">Where I've worked</h2><ul class="fields rv"><li class="glass"><b>Technology</b>Commercial analytics and reporting: revenue, product adoption, and shared definitions so every team reads the same numbers the same way.</li><li class="glass"><b>Travel and hospitality</b>Turning manual work, such as quotes and rate loading, into automated processes, from first requirements through to user training.</li><li class="glass"><b>Life sciences</b>Data strategy, governance and marketing measurement, so decisions rest on information people can rely on.</li></ul>
+<h2 class="rv" style="margin-top:clamp(56px,7vw,96px)">What I bring</h2><div class="skill rv"><div><h3>Strategy and consulting</h3><ul class="dots"><li>Structuring ambiguous problems</li><li>Current-state assessments and gap analysis</li><li>Roadmaps and operating models</li></ul></div><div><h3>Analytics and insight</h3><ul class="dots"><li>Commercial and performance analysis</li><li>KPI frameworks and measurement</li><li>SQL, Azure Synapse and DAX</li></ul></div><div><h3>Data and transformation</h3><ul class="dots"><li>Data governance and quality</li><li>Process automation and redesign</li><li>Change, training and handover</li></ul></div><div><h3>Delivery and leadership</h3><ul class="dots"><li>Planning, risks and dependencies across teams</li><li>Workshops and executive updates</li><li>Mentoring and leading distributed teams</li></ul></div></div></div></section>
+</div>
+
+<div class="view" id="v-learn">
+<section class="page"><div class="in"><h1>Free guides and quizzes</h1><p class="lede" style="margin-top:22px">The things they don't teach you in school, in plain words. Where I lean on research, I name it.</p>
+<h2 style="margin-top:clamp(48px,6vw,84px);font-size:clamp(32px,3.6vw,46px)">Start with a quiz</h2><div class="three"><a class="box glass tilt" href="#quiz" style="text-decoration:none"><h3 style="font-size:34px">Whose life are you building?</h3><p style="margin:12px 0 14px">Twelve questions that draw your blueprint, one part of the house at a time. It goes with my book.</p><span class="go">Discover my blueprint</span></a><a class="box glass tilt" href="#future-you" style="text-decoration:none"><h3 style="font-size:34px">Present you or future you?</h3><p style="margin:12px 0 14px">Ten quick questions on who gets the best of you: the person you are today, or the one you're saving everything for.</p><span class="go">Take the test</span></a><a class="box glass tilt" href="#money-type" style="text-decoration:none"><h3 style="font-size:34px">What's your money personality?</h3><p style="margin:12px 0 14px">Twelve statements that show what you believe about money, with a seven-day plan to match.</p><span class="go">Take the quiz</span></a></div>
+<h2 style="margin-top:clamp(56px,7vw,96px);font-size:clamp(32px,3.6vw,46px)">Then go deeper with a guide</h2><div class="covs" data-covs style="margin-top:28px"></div></div></section>
+</div>
+
+<div class="view" id="v-future-you"><section class="page"><div class="in quiz"><div class="stack"><h1 style="font-size:clamp(42px,5vw,68px)">Present you or future you?</h1><p class="lede">Some of us save the good plates, the rest and the fun for later. Some of us forget later is coming. Ten questions will show you who gets the best of you.</p><p class="tiny">Built on published research about <a href="https://pubmed.ncbi.nlm.nih.gov/31107602/">how connected we feel to our future selves</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/19774230/">how that shapes saving</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/20483819/">how we savour small pleasures</a>, and <a href="https://doi.org/10.1086/714363">why we stop using things we love</a>. The questions are my own and haven't been scientifically tested, so use your result for reflection.</p></div><div class="card glass" id="sd" aria-live="polite"></div></div></section></div>
+
+<div class="view" id="v-money-type"><section class="page"><div class="in quiz"><div class="stack"><h1 style="font-size:clamp(42px,5vw,68px)">What's your money personality?</h1><p class="lede">How you treat money often starts with what you believe about it. In 12 quick statements you'll see which of these sounds most like you.</p><ul class="types"><li><b>Giver</b><span>Keeps a little distance from money</span></li><li><b>Dreamer</b><span>Sees money as the key to a bigger life</span></li><li><b>Achiever</b><span>Measures progress by it</span></li><li><b>Guardian</b><span>Watches it closely, just in case</span></li></ul><p class="tiny">Inspired by a <a href="https://doi.org/10.4148/jft.v2i1.451">2011 study of 422 people</a> by Klontz and colleagues, which found four patterns in how people think about money. My questions are original and haven't been scientifically tested, so use your result as a starting point.</p></div><div class="card glass" id="card" aria-live="polite"></div></div></section></div>
+
+<div class="view" id="v-tools"><section class="page"><div class="in"><h1>Free tools</h1><p class="lede" style="margin-top:20px">One for your money, one for your mood, one for a problem that won't budge. Nothing you type leaves this page.</p><div class="tools"><div class="box glass"><h2 style="font-size:clamp(32px,3.8vw,48px)">How much can you spend, guilt-free?</h2><p style="margin-top:14px">Pay your future self first, cover the bills, and the rest is yours to enjoy. The yellow lines show where to aim.</p>
+<div class="seg" role="group" aria-label="Choose a split" id="seg"><button type="button">Steady 50/30/20</button><button type="button">Stretch 40/30/30</button></div>
+<div class="calc" id="calc"><label for="c-in" style="grid-column:1/-1">Take-home pay each month <output id="o-in"></output><input type="range" id="c-in" min="1000" max="15000" step="100" value="4000"></label><label for="c-need">Bills, rent, utilities and food <output id="o-need"></output><span class="track"><input type="range" id="c-need" min="0" max="100" value="50"><i class="mark" id="m-need"></i></span></label><label for="c-save">Saving and investing <output id="o-save"></output><span class="track"><input type="range" id="c-save" min="0" max="50" value="20"><i class="mark" id="m-save"></i></span></label></div>
+<p class="sum" id="sum" aria-live="polite"></p><p>a month to spend on whatever you love</p><div class="split" id="split" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="keys"><span style="--c:var(--ink)">Bills</span><span style="--c:var(--ox)">Future you</span><span style="--c:#eeb3bb">Guilt-free</span><span style="--c:var(--sun)">Left over, send it to future you</span></div><div class="today tell" id="tell" aria-live="polite"></div>
+<p class="tiny">Sample numbers: slide them to match yours. The 50/30/20 split comes from the book All Your Worth by Elizabeth Warren and Amelia Warren Tyagi. This is general education, so adjust it to your life. <a href="#read-first-to-invest">Read the money post</a></p></div>
+<aside class="box glass" style="padding:30px 26px"><h3>One good thing from today</h3><p class="tiny" style="margin-top:8px">The more a word comes up, the bigger it grows.</p><div class="cloud" id="cloud"></div><form class="say" id="gform"><input class="fld" id="gword" maxlength="24" autocomplete="off" placeholder="My morning coffee" aria-label="A word or two"><button class="btn" style="padding:0 20px">Add</button></form></aside></div><div class="box glass duo" id="unstick" style="margin-top:clamp(20px,3vw,40px)"><div class="stack"><h2 style="font-size:clamp(32px,3.8vw,48px)">What are you stuck on?</h2><p>Pick the one that sounds familiar. The right question is usually half the work.</p></div><div><div class="chips" id="stuck" style="margin-top:0"></div><div class="today" id="ask" aria-live="polite" style="margin-bottom:0"></div></div></div></div></section></div>
+
+<div class="view" id="v-blog"><section class="page"><div class="in"><h1>The blog</h1><p class="lede" style="margin-top:20px">Short reads on consulting, data, money and people. A minute or two each, with the research linked at the end.</p><div class="chips" id="cats" role="group" aria-label="Filter posts"></div><div class="plist" id="plist" style="margin-top:10px"></div></div></section></div>
+<div class="view" id="v-post"><section class="page"><article class="post" id="post"></article></section></div>
+<div class="view" id="v-poems"><canvas id="bubbles" aria-hidden="true"></canvas><section class="page"><div class="in"><h1>Poems</h1><p class="lede" style="margin-top:20px">For the days when plain sentences aren't enough.</p><div class="poems" id="poemlist"></div></div></section></div>
+
+<div class="view" id="v-book"><section class="page"><div class="in duo"><div class="stack"><h1>Built Without a Blueprint</h1><p class="lede">Shaping a life of your own from the circumstances you're given.</p><p>Arriving July 2027.</p><div class="row"><a class="btn" href="#quiz">Whose life are you building? Take the quiz</a><a class="btn o" data-wait>Add me to the waitlist</a></div><p class="tiny" data-waitnote></p></div><div class="book" data-book></div></div>
+<div class="in"><h2 class="rv" style="margin-top:clamp(48px,6vw,80px);font-size:clamp(32px,3.6vw,46px)">Where it is today</h2><ol class="steps"><li class="ok">The idea</li><li class="now">First draft, happening now</li><li>Editing and cover</li><li>In your hands, July 2027</li></ol></div></section></div>
+
+<div class="view" id="v-quiz"><section class="page"><div class="in"><div class="hd"><a class="go" href="#book">About the book</a></div><div id="bp"></div></div></section><dialog id="bpdlg" aria-label="Your drawing"></dialog></div>
+
+<div class="view" id="v-connect"><section class="page"><div class="in"><h1>Connect with me</h1><p class="lede" style="margin-top:20px">Say hello, ask a question, or tell me I'm wrong about something. I like that too.</p><div class="ways" id="ways"></div>
+<div class="duo box glass" style="margin-top:20px"><div class="stack"><h2 style="font-size:clamp(34px,4vw,52px)">Fifteen minutes, you and me</h2><p>It's free. Good reasons to book:</p><ul class="dots"><li>You'd like to work together</li><li>You're stuck on a messy problem and want a thinking partner</li><li>You read something here and see it differently</li></ul></div><div><p style="margin-bottom:16px">Evenings, 5:30 to 8:30 PM Eastern</p><div class="times" id="times" role="group" aria-label="Pick a time, Eastern"></div><div class="row" style="margin-top:22px;align-items:center"><button class="btn" id="bookit" type="button">Ask for this time</button><span id="bmsg" class="tiny" role="status"></span></div></div></div></div></section></div>
+</main>
+
+<dialog id="drawer" aria-label="Read more"></dialog>
+
+<footer id="join"><div class="in"><div class="duo"><div class="stack"><h2>One thing they don't teach you in school, every other week</h2><p class="lede">The idea, the research behind it, and something small to try that day. Join and the first guide, From Saving to Investing, is yours free.</p></div><form id="signup"><label for="email">Your email</label><div class="say"><input class="fld" type="email" id="email" required autocomplete="email" placeholder="you@example.com"><button class="btn">Send me the first one</button></div><p class="tiny" style="margin-top:14px">This opens an email to shazmeenjs@gmail.com. Press send and you're on the list. Ask to leave any time.</p><p class="msg" id="smsg" role="status"></p></form></div><div class="fine"><div class="dock" data-dock></div><span>Photos: Unsplash</span></div></div></footer>
+<script src="assets/js/content.js"></script>
+<script src="assets/js/background.js"></script>
+<script src="assets/js/bubbles.js"></script>
+<script src="assets/js/house.js"></script>
+<script src="assets/js/blueprint.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
 </html>
