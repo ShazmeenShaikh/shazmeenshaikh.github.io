@@ -44,4 +44,3 @@ Edits are made in `shazmeen-website`, which is private. The finished version is 
 - [ ] Email sign-ups (for now, every form opens an email)
 - [ ] The four PDF guides
 - [ ] Resume
-- [ ] Own travel photos and poems

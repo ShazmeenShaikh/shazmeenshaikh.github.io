@@ -116,8 +116,20 @@ window.GUIDES=[
 {k:'race',s:'Freedom',t:'Beyond the Rat Race',w:'Choosing your own pace',f:'For anyone ready to decide what matters.',o:'Work out what you want, then plan towards it.',l:['Naming your values and what comes first','Deciding where to draw the line','Saying no, kindly and quickly']}];
 // Poems. The Poems page and its links appear by themselves once there is at least one here, like this:
 // {t:'Title',p:"First line\nSecond line"},
-window.POEMS=[];
+// Add s:"..." with a shorter snippet for the home page if the poem is long.
+window.POEMS=[
+{t:"The view",p:"The closer you look,\nthe harder it is to see.\nThe farther you look,\nthe smaller you seem.\n\nThe universe has always told us\nto sit back and enjoy the view.\nIt's only us who hurry\nto an ending\nevery living thing reaches anyway."},
+{t:"A new start",p:"Calm yourself down\nfor what is about to arrive.\nHold your heart.\nLet the fresh water from the skies\nwash you clean.\n\nWhat is gone might never come back,\nso why worry about a saddened past?\nBuild a new home in a foreign city.\nStare at the raindrops,\nshiny and pretty.\n\nYou could love for a thousand years,\nand maybe the next day\nnot love at all.\nIt's okay to change your heart,\nto change yourself.\n\nIt's okay to end the past.\nIt's a beautiful path\nto a new start.",s:"Build a new home in a foreign city.\nStare at the raindrops,\nshiny and pretty.\n\nIt's okay to end the past.\nIt's a beautiful path\nto a new start."},
+{t:"Listen twice",p:"My sanity might look insane to you.\nThe oceans I cry\nmight be puddles to you.\n\nHush, stranger.\nListen twice before you judge."},
+{t:"Calm",p:"The roar of the waves\nwhen they meet the shore.\nThe smell of soil after rain,\nand crickets whispering again.\n\nThe silence of the night,\nthe flight of birds at dawn,\nthe touch of wind on your skin,\nthe feet of a newborn.\n\nThe arms of your lover,\nwhere serenity is rediscovered.\nThe way a flower unfurls.\nPizza with extra cheese.\n\nWhat calms me is still hard to express.\nSurely an artist made all this.\nLook at the things they drew,\nand yet the best of the art\nturned out to be you.",s:"The smell of soil after rain,\nand crickets whispering again.\nThe way a flower unfurls.\nPizza with extra cheese.\n\nWhat calms me is still hard to express."},
+{t:"The brighter side",p:"One day you'll look back\nat the fights you shouldn't have fought,\nthe friends you shouldn't have let go,\nand everything you'd do better\nif only you knew.\n\nBut look at the brighter side.\nYou made that one real friend.\nYou got the degree\nyou thought would be no use,\nand you went to Disneyland,\nlike you always wanted.\n\nMaybe you were lucky enough\nto see the northern lights,\nor the comet that comes\nonce in a thousand years.",s:"But look at the brighter side.\nYou made that one real friend.\nYou got the degree\nyou thought would be no use,\nand you went to Disneyland,\nlike you always wanted."}];
 
 // Travel photos. The photo strip appears once there is at least one here. Put the picture in assets/img, then add:
-// ['file-name-without-.jpg','Caption'],
-window.PHOTOS=[];
+// ['file-name-without-.jpg','Caption','What the picture shows, for people who can\'t see it'],
+window.PHOTOS=[
+['stone-arch', 'Through the rock', 'Shazmeen leaning out of an arch of pale weathered stone, arms stretched to both sides'],
+['big-sky', 'More sky than plans', 'Shazmeen from behind on a dirt trail through golden brush, under a huge blue sky with bright clouds'],
+['canyon', 'Following the light', 'Shazmeen from behind inside a glowing orange slot canyon, one hand on the rock'],
+['autumn', 'Autumn, up close', 'Shazmeen laughing behind a yellow maple leaf under a red and orange tree'],
+['stars', 'Worth staying up for', 'A dark blue night sky full of stars'],
+['lake-path', 'Last of the snow', 'Shazmeen on a lakeside path, one arm in the air holding an orange hat, patches of snow behind']];

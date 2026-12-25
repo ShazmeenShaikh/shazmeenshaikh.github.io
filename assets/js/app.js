@@ -30,7 +30,7 @@ let match='';const drawG=()=>$$('[data-covs]').forEach(e=>e.innerHTML=G.map(g=>`
 const mini=a=>`<div class="mini">${a.map(([u,t,d])=>`<a href="${u}"><b>${t}</b><span>${d}</span></a>`).join('')}</div>`,OFF=P.filter(p=>!['Consulting','Data'].includes(p.cat));
 const TABS=[['Quizzes','Three ways to know yourself',()=>`<div class="stack"><h3 style="font-size:34px">Why do we do what we do?</h3><p>Psychology is my favourite rabbit hole. The best place to start is with yourself.</p></div>`+mini([['#quiz','Whose life are you building?','Twelve questions, three minutes'],['#future-you','Present you or future you?','Ten questions, two minutes'],['#money-type',"What's your money personality?",'Twelve statements, two minutes']])],
 ['Blog','Life, money and the mind',()=>`<div class="stack"><h3 style="font-size:34px">Notes on living well</h3><p>Short reads, a minute or two each, with the research linked at the end.</p><a class="go" href="#blog" data-cat="All">Every post</a></div>`+mini(OFF.slice(0,3).map(p=>['#read-'+p.id,p.t,p.x]))],
-...(V.length?[['Poems','For when plain sentences fall short',()=>`<div class="stack"><h3 style="font-size:34px">${V[pi].t}</h3><div class="row" style="gap:8px 26px"><button class="go" type="button" data-turn>Another one</button><a class="go" href="#poems">All poems</a></div></div><p class="vs" aria-live="polite">${V[pi].p}</p>`]]:[]),
+...(V.length?[['Poems','For when plain sentences fall short',()=>`<div class="stack"><h3 style="font-size:34px">${V[pi].t}</h3><div class="row" style="gap:8px 26px"><button class="go" type="button" data-turn>Another one</button><a class="go" href="#poems">All poems</a></div></div><p class="vs" aria-live="polite">${V[pi].s||V[pi].p}</p>`]]:[]),
 ['Travel','Three countries, 41 states',()=>`<div class="stack"><h3 style="font-size:34px">41 states down, 9 to go</h3><div class="meterb"><i></i></div><p>I've lived in three countries, too. Each place changed my mind about something.</p></div>`+mini([['#travel',"Where I've been",PHOTOS.length?'Photos from the road':'And how far I have to go'],['#read-own-rules','Every place has its own rules','On not taking things personally']])]];
 $('#tabs').innerHTML=TABS.map((t,i)=>`<button class="tab glass rv" type="button" style="--d:${i*.08}s" aria-expanded="false" aria-controls="fold" data-tab="${i}"><b>${t[0]}</b><span>${t[1]}</span></button>`).join('');
 let tab=-1,pi=0;const fillTab=()=>$('#foldin').innerHTML=`<div class="pan glass swap${TABS[tab][0]==='Poems'?' rosy':''}">${TABS[tab][2]()}</div>`;
@@ -43,7 +43,7 @@ $('#stuck').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if
 
 // poems: without any, the page and its link stay out of sight
 if(!V.length)$$('#v-poems,nav a[href="#poems"]').forEach(e=>e.remove());
-else $('#poemlist').innerHTML=V.map(p=>`<article class="glass tilt rv"><h3>${p.t}</h3><p>${p.p}</p></article>`).join('');
+else $('#poemlist').innerHTML=V.map(p=>`<article class="glass rv"><h3>${p.t}</h3><p>${p.p}</p></article>`).join('');
 
 // blog
 const row=p=>`<a href="#read-${p.id}"><span>${p.cat}</span><h3>${p.t}</h3><span>${p.x}</span><span>${mins(p)}</span></a>`,f0=P[0];
@@ -52,7 +52,7 @@ const cats=['All',...new Set(P.map(p=>p.cat))];let cat='All';const drawB=()=>{$(
 
 $$('[data-wait]').forEach(e=>e.href=window.SITE.waitlist);$$('[data-waitnote]').forEach(e=>e.textContent=window.SITE.waitlistNote);
 $$('[data-book]').forEach(e=>e.innerHTML='<div class="vol" role="img" aria-label="Book cover: Built Without a Blueprint by Shazmeen Shaikh"><img src="assets/img/book-cover.jpg" alt=""></div>');
-$('#strip').innerHTML=PHOTOS.map(([i,c])=>`<figure><div class="par"><img src="assets/img/${i}.jpg" alt="${c}"></div><figcaption>${c}</figcaption></figure>`).join('');const step=d=>$('#strip').scrollBy({left:d*($('#strip figure').offsetWidth+22),behavior:still?'auto':'smooth'});$('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1);if(!PHOTOS.length)[$('#strip'),$('#prev').parentElement].forEach(e=>e.hidden=true);
+$('#strip').innerHTML=PHOTOS.map(([i,c,a])=>`<figure class="pane"><div><img src="assets/img/${i}.jpg" alt="${a}" loading="lazy"><figcaption>${c}</figcaption></div></figure>`).join('');const step=d=>$('#strip').scrollBy({left:d*($('#strip figure').offsetWidth+22),behavior:still?'auto':'smooth'});$('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1);if(!PHOTOS.length)[$('#strip'),$('#prev').parentElement].forEach(e=>e.hidden=true);
 
 // pages
 const pages=$$('.view').map(v=>v.id.slice(2));let here='';

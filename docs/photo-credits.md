@@ -1,6 +1,6 @@
 # Photo credits
 
-Stock photos are from Unsplash, cropped and toned. The portrait and book cover belong to Shazmeen Shaikh.
+Stock photos are from Unsplash, cropped and toned. The portrait, travel photos and book cover belong to Shazmeen Shaikh.
 
 | File | Photographer | Source |
 | --- | --- | --- |
