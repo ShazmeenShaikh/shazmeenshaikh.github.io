@@ -1,7 +1,7 @@
 // Addresses that change when the site goes live.
 // url: the public web address, for example 'https://www.example.com'. Quiz sharing adds the link once this is filled in.
 // waitlist: where the book waitlist buttons go. Swap the email link for a sign-up page when there is one, and update the note.
-window.SITE={url:'https://shazmeenshaikh.github.io/',waitlist:'mailto:shazmeenjs@gmail.com?subject='+encodeURIComponent('Book waitlist')+'&body='+encodeURIComponent('Hi Shazmeen, please add me to the waitlist for Built Without a Blueprint.'),waitlistNote:'This opens an email to shazmeenjs@gmail.com. Press send and you’re on the list.'};
+window.SITE={url:'https://shazmeenshaikh.github.io/',waitlist:'mailto:shazmeenjs@gmail.com?subject='+encodeURIComponent('Book waitlist')+'&body='+encodeURIComponent('Hi Shazmeen, please add me to the waitlist for Built Without a Blueprint.'),waitlistNote:'This opens your email app. Press send and you’re on the list.'};
 // Blog posts. A string is a paragraph, {h} a heading, {l} a list. src = sources, next = where to go after.
 window.POSTS=[
 {id:'projects-slip',cat:'Consulting',img:'tower',t:'Why good projects still slip',x:'Twenty minutes before you start can save you months.',b:[

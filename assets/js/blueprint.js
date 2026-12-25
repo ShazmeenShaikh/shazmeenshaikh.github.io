@@ -68,8 +68,8 @@ const setPt = i => { S.pt = i; root.querySelectorAll('.parts button').forEach((b
 
 // the drawing as a picture: house, type, seven answers and prompts
 const png = async () => {
-  const r = R[score(Q.map((_, i) => key(i)))], W = 1200, c = document.createElement('canvas'), x = c.getContext('2d'), ser = '"Bodoni Moda",Georgia,serif', sans = '"Hanken Grotesk",Arial,sans-serif';
-  await Promise.all(['500 60px "Bodoni Moda"', 'italic 400 30px "Bodoni Moda"', '400 24px "Hanken Grotesk"', '600 24px "Hanken Grotesk"'].map(f => document.fonts.load(f).catch(() => 0)));
+  const r = R[score(Q.map((_, i) => key(i)))], W = 1200, c = document.createElement('canvas'), x = c.getContext('2d'), ser = '"Playfair Display",Georgia,serif', sans = '"Figtree",Arial,sans-serif';
+  await Promise.all(['500 60px "Playfair Display"', 'italic 400 30px "Playfair Display"', '400 24px "Figtree"', '600 24px "Figtree"'].map(f => document.fonts.load(f).catch(() => 0)));
   const wrap = (t, f, w) => { x.font = f; const out = []; let l = ''; for (const k of t.split(' ')) { if (l && x.measureText(l + ' ' + k).width > w) { out.push(l); l = k; } else l = l ? l + ' ' + k : k; } return [...out, l]; };
   const rows = A.map((p, i) => { const w = 470; return { n: p[0], i, q: wrap(Q[p[1] - 1][1], `400 21px ${sans}`, w), a: wrap('“' + said(p[1] - 1) + '”', `600 24px ${sans}`, w), p: wrap(p[2], `italic 400 25px ${ser}`, w) }; });
   const hOf = o => 52 + o.q.length * 28 + o.a.length * 32 + o.p.length * 33 + 42, col = [rows.slice(0, 4), rows.slice(4)], top = 1050, h = top + Math.max(...col.map(k => k.reduce((s, o) => s + hOf(o), 0))) + 90;

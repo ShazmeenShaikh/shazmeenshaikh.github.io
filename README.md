@@ -22,6 +22,8 @@ Edits are made in `shazmeen-website`, which is private. The finished version is 
 | `assets/js/app.js` | Menus, quizzes, tools and contact links |
 | `assets/js/background.js` | The moving contour lines and glass |
 | `assets/js/bubbles.js` | The pink glass bubbles on the poems page |
+| `assets/js/stars.js` | The dusk sky behind the side quests |
+| `assets/js/book.js` | The book you can turn around, and the words on its back cover |
 | `assets/js/blueprint.js` | The book quiz, Whose life are you building?: questions, results and scoring |
 | `assets/js/house.js` | The house drawing, in twelve steps |
 | `assets/css/quiz.css` | The quiz page's own blue and yellow look |
